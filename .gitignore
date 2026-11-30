@@ -1,0 +1,12 @@
+uploads/
+.env
+.env.local
+.vscode/launch.json
+iniciar-*.ps1
+.venv/
+__pycache__/
+*.pyc
+ia/modelo/
+node_modules/
+target/
+dist/

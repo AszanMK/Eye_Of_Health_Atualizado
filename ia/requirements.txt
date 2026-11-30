@@ -1,0 +1,8 @@
+# Use a mesma versão do TensorFlow/Keras do Colab onde o modelo foi treinado
+# (no Colab:  !pip list | grep -i -E "tensorflow|keras"  e fixe aqui, ex.: tensorflow==2.21.0)
+tensorflow>=2.21.0
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+opencv-python-headless>=4.8
+numpy
